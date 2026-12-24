@@ -1,21 +1,23 @@
 <div align="center">
 
-<a href="https://mahinite.pages.dev">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:111827,55:172235,100:D94551&amp;height=235&amp;section=header&amp;text=Mahin&amp;fontSize=54&amp;fontColor=FFFFFF&amp;font=Instrument+Serif&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=Building%20useful%20things%20with%20curiosity%20and%20intention.&amp;descSize=16&amp;descAlignY=59" alt="Mahin — Building useful things with curiosity and intention."/>
+<a href="https://mahinite.xyz/">
+  <img width="100%" src="https://raw.githubusercontent.com/mahinite/Portfolio/main/public/og-preview.png" alt="Salam, I'm Mahin — Arifeen Siddiquei Mahin's portfolio"/>
 </a>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=14&amp;duration=2800&amp;pause=1000&amp;color=F07880&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=560&amp;height=38&amp;lines=Turning+ideas+into+tools+worth+using.;Build.+Test.+Learn.+Refine.;Product+thinking+meets+hands-on+development." alt="Animated introduction"/>
 
 <br/>
 
-<a href="https://mahinite.pages.dev"><img src="https://img.shields.io/badge/PORTFOLIO-202B3C?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=FBBF24" alt="Portfolio"/></a>
-<a href="https://github.com/mahinite?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-202B3C?style=for-the-badge&amp;logo=github&amp;logoColor=F1F5F9" alt="Projects"/></a>
-<a href="https://www.instagram.com/mahinite/"><img src="https://img.shields.io/badge/INSTAGRAM-202B3C?style=for-the-badge&amp;logo=instagram&amp;logoColor=D94551" alt="Instagram"/></a>
-<a href="https://www.youtube.com/@mahinite"><img src="https://img.shields.io/badge/YOUTUBE-202B3C?style=for-the-badge&amp;logo=youtube&amp;logoColor=FBBF24" alt="YouTube"/></a>
+<a href="https://mahinite.xyz/"><img src="https://img.shields.io/badge/PORTFOLIO-MAHINITE.XYZ-D94551?style=for-the-badge&amp;logo=cloudflarepages&amp;logoColor=F1F5F9" alt="Visit portfolio"/></a>
+<a href="https://github.com/mahinite?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-0B0F17?style=for-the-badge&amp;logo=github&amp;logoColor=F1F5F9" alt="GitHub projects"/></a>
+<a href="https://www.instagram.com/_.mahin.n_/"><img src="https://img.shields.io/badge/INSTAGRAM-0B0F17?style=for-the-badge&amp;logo=instagram&amp;logoColor=F07880" alt="Instagram"/></a>
+<a href="https://www.youtube.com/@mahinite"><img src="https://img.shields.io/badge/YOUTUBE-0B0F17?style=for-the-badge&amp;logo=youtube&amp;logoColor=D94551" alt="YouTube"/></a>
 
 <br/><br/>
 
-*Student · Builder · Product-minded tinkerer*
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=14&amp;duration=2800&amp;pause=1000&amp;color=F07880&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=560&amp;height=38&amp;lines=Turning+ideas+into+tools+worth+using.;Build.+Test.+Learn.+Refine.;Software+%C2%B7+AI+%C2%B7+Product+Design" alt="Software, AI and product design"/>
+
+**Student · Software builder · AI enthusiast**
+
+`DHAKA, BANGLADESH` &nbsp;·&nbsp; `UTC+6`
 
 </div>
 
@@ -23,47 +25,23 @@
 
 <div align="center">
 
-### `01` &nbsp; THE PERSON BEHIND THE PROJECTS
+### `01` &nbsp; ABOUT ME
 
 </div>
 
-I'm Mahin — a student interested in the space where software, AI, and thoughtful product design meet.
+Salam, I'm **Mahin**. I'm a student and software builder based in Dhaka, Bangladesh. I enjoy making useful products, exploring AI agents, and paying attention to the small details that make an interface feel right.
 
-I like taking ideas from **"this would be useful"** to something people can actually use. That means exploring a problem, figuring out what the simplest useful version looks like, and then working through the details until it feels right.
+I like taking an idea from its first sketch to a working app. Along the way, I move between product design, frontend development, and the systems behind the screen.
 
-Most projects start with a question:
-
-> **"What would a useful version of this look like?"**
-
-Then I try to build it.
+Explore my projects and story at **[mahinite.xyz ↗](https://mahinite.xyz/)**.
 
 ---
 
 <div align="center">
 
-### `02` &nbsp; MY TECH WORLD
+### `02` &nbsp; SELECTED WORKS
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,react,vite,tailwind,html,css&amp;theme=dark&amp;perline=8" alt="Python, JavaScript, TypeScript, React, Vite, Tailwind, HTML and CSS"/>
-
-<img src="https://skillicons.dev/icons?i=dart,flutter,supabase,git,github,vscode,linux,qt&amp;theme=dark&amp;perline=8" alt="Dart, Flutter, Supabase, Git, GitHub, VS Code, Linux and Qt"/>
-
-<br/>
-
-`SOFTWARE` &nbsp;·&nbsp; `AI / LLMs` &nbsp;·&nbsp; `PRODUCT DESIGN` &nbsp;·&nbsp; `DESKTOP APPS` &nbsp;·&nbsp; `WEB` &nbsp;·&nbsp; `MOBILE`
-
-</div>
-
-I enjoy moving between the idea, the interface, and the engineering underneath it. My projects have taken me from Python desktop apps and browser extensions to Flutter experiments and React-based tools.
-
-I'm especially interested in AI-assisted development, but the goal is still to understand what I'm building — not just get an output running.
-
----
-
-<div align="center">
-
-### `03` &nbsp; THINGS I'VE BUILT
-
-*Ideas are the starting point. Making them useful is the fun part.*
+*Projects, experiments, and tools I've built along the way.*
 
 </div>
 
@@ -71,100 +49,93 @@ I'm especially interested in AI-assisted development, but the goal is still to u
 <tr>
 <td width="50%" valign="top">
 
-<h3><a href="https://github.com/mahinite/fikro-public">Fikro ↗</a></h3>
+<h3><a href="https://github.com/Mahinite/Shelf">Shelf ↗</a></h3>
 
-**Capture ideas before they're lost.**
+**A calmer place for study notes.**
 
-A local-first idea workspace for collecting hooks, references, and creative concepts — then finding them again when it's time to make something. Includes a desktop app and a Chrome companion.
+A Flutter study library for organizing and sharing PDFs through rooms, subjects, and chapters.
 
-<br/>
-
-<code>PYTHON</code> &nbsp; <code>PYSIDE6</code> &nbsp; <code>CHROME EXTENSION</code>
+`FLUTTER` · `DART` · `SUPABASE`
 
 </td>
 <td width="50%" valign="top">
 
-<h3><a href="https://github.com/mahinite/Tawt">TAWT ↗</a></h3>
+<h3><a href="https://github.com/farazkayan/SoundMesh">SoundMesh ↗</a></h3>
 
-**Pick a task. Focus. Execute.**
+**Multiple phones. One listening experience.**
 
-A lightweight productivity assistant built around tasks, a focus bar, and Pomodoro sessions. An experiment in making focused workflows feel simple and distraction-free.
+A collaborative Android project exploring synchronized audio playback across nearby devices.
 
-<br/>
-
-<code>REACT</code> &nbsp; <code>VITE</code> &nbsp; <code>TAURI</code>
+`ANDROID` · `AUDIO` · `COLLABORATION`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<h3><a href="https://github.com/mahinite/Shelf">Shelf ↗</a></h3>
+<h3><a href="https://github.com/mahinite/tawt-legacy">TAWT Legacy ↗</a></h3>
 
-**A calmer place for study notes.**
+**Pick a task. Focus. Execute.**
 
-A notebook-inspired study app for organising learning material into rooms, subjects, chapters, and documents.
+A lightweight, installable focus timer built around a task list and focused work sessions.
 
-<br/>
-
-<code>FLUTTER</code> &nbsp; <code>DART</code> &nbsp; <code>SUPABASE</code>
+`REACT` · `TYPESCRIPT` · `PWA`
 
 </td>
 <td width="50%" valign="top">
 
-<h3>SoundMesh</h3>
+<h3><a href="https://github.com/mahinite/fikro-public">Fikro ↗</a></h3>
 
-**Multiple phones. One listening experience.**
+**Capture ideas before they're lost.**
 
-A collaborative Android project exploring synchronized audio playback across nearby phones, turning devices people already have into a shared speaker setup.
+A local-first workspace for collecting creative ideas, hooks, and references with a desktop app and Chrome companion.
 
-<br/>
-
-<code>ANDROID</code> &nbsp; <code>AUDIO</code> &nbsp; <code>COLLABORATION</code>
+`PYTHON` · `PYSIDE6` · `CHROME EXTENSION`
 
 </td>
 </tr>
 </table>
 
 <div align="center">
-
-<a href="https://github.com/mahinite?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-D94551?style=for-the-badge&amp;logo=github&amp;logoColor=F1F5F9" alt="Explore all repositories"/>
-</a>
-
+  <a href="https://mahinite.xyz/"><img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-D94551?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=F1F5F9" alt="Explore portfolio"/></a>
+  <a href="https://github.com/mahinite?tab=repositories"><img src="https://img.shields.io/badge/ALL_REPOSITORIES-202B3C?style=for-the-badge&amp;logo=github&amp;logoColor=F1F5F9" alt="All repositories"/></a>
 </div>
 
 ---
 
 <div align="center">
 
-### `04` &nbsp; HOW I LIKE TO BUILD
+### `03` &nbsp; MY TECH WORLD
 
-*Start with the problem. Keep the solution intentional.*
+<img src="https://skillicons.dev/icons?i=python,js,ts,react,vite,tailwind,html,css&amp;theme=dark&amp;perline=8" alt="Python, JavaScript, TypeScript, React, Vite, Tailwind, HTML and CSS"/>
+
+<img src="https://skillicons.dev/icons?i=dart,flutter,supabase,git,github,vscode,linux,qt&amp;theme=dark&amp;perline=8" alt="Dart, Flutter, Supabase, Git, GitHub, VS Code, Linux and Qt"/>
+
+<br/>
+
+`SOFTWARE` · `AI / LLMs` · `PRODUCT DESIGN` · `MOBILE` · `WEB`
 
 </div>
 
-I prefer practical problems over technology for its own sake. I like clean interfaces, useful details, and products that don't make simple things harder than they need to be.
+I enjoy working across interfaces and implementation, with a particular interest in AI-assisted development, product design, and motion.
+
+---
+
+<div align="center">
+
+### `04` &nbsp; HOW I BUILD
+
+</div>
+
+I start with a practical problem, build the smallest useful version, and refine it through testing and feedback. Curiosity and understanding guide how I use AI tools along the way.
 
 ```text
-  💡  NOTICE A PROBLEM
-   │
-   ▼
-  🧭  UNDERSTAND THE FRICTION
-   │
-   ▼
-  🔨  BUILD THE SMALLEST USEFUL VERSION
-   │
-   ▼
-  🧪  TEST · BREAK · REFINE
-   │
-   ▼
-  🚀  SHIP, LEARN, REPEAT
-   │
-   └──────────────► "What could be better?"
+Notice a problem
+  → Understand the friction
+  → Build a useful first version
+  → Test and refine
+  → Ship and learn
 ```
-
-AI tools are part of my workflow, but curiosity and understanding stay at the centre. I want to get better at making good decisions, not just generating more code.
 
 ---
 
@@ -172,21 +143,12 @@ AI tools are part of my workflow, but curiosity and understanding stay at the ce
 
 ### `05` &nbsp; GITHUB, IN NUMBERS
 
-*An evolving snapshot of the things I've been working on.*
-
-<br/>
-
 <a href="https://github.com/mahinite">
-  <img
-    width="100%"
-    src="./github-metrics.svg"
-    alt="Mahin's GitHub statistics, programming languages and contribution activity"
-  />
+  <img width="480" src="./github-metrics.svg" alt="GitHub activity, languages and community metrics"/>
 </a>
 
 <br/>
-
-<sub>Statistics, languages and contribution activity — generated automatically with GitHub Actions.</sub>
+<sub>Updated by GitHub Actions.</sub>
 
 </div>
 
@@ -194,31 +156,15 @@ AI tools are part of my workflow, but curiosity and understanding stay at the ce
 
 <div align="center">
 
-### `06` &nbsp; THE CONTRIBUTION TRAIL
-
-*Small steps add up. Every contribution has a story.*
-
-<br/>
+### `06` &nbsp; CONTRIBUTION TRAIL
 
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/mahinite/mahinite/output/github-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/mahinite/mahinite/output/github-snake.svg"
-  />
-  <img
-    width="100%"
-    src="https://raw.githubusercontent.com/mahinite/mahinite/output/github-snake.svg"
-    alt="Mahin's animated GitHub contribution snake"
-  />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahinite/mahinite/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mahinite/mahinite/output/github-snake.svg"/>
+  <img width="100%" src="https://raw.githubusercontent.com/mahinite/mahinite/output/github-snake.svg" alt="Animated GitHub contribution trail"/>
 </picture>
 
-<br/>
-
-<sub>Contribution animation generated automatically with GitHub Actions.</sub>
+<sub>Generated automatically with GitHub Actions.</sub>
 
 </div>
 
@@ -226,50 +172,25 @@ AI tools are part of my workflow, but curiosity and understanding stay at the ce
 
 <div align="center">
 
-### `07` &nbsp; OUTSIDE THE TERMINAL
+### `07` &nbsp; SAY HI
 
-I enjoy the creative side of building things too — visual design, motion, and video editing. I'm interested in how small visual choices shape the way a product feels, not just how it functions.
+I also enjoy visual design, motion, and video editing.
 
-<br/><br/>
-
-<a href="https://www.instagram.com/mahinite/"><img src="https://img.shields.io/badge/INSTAGRAM-202B3C?style=for-the-badge&amp;logo=instagram&amp;logoColor=D94551" alt="Instagram"/></a>
-<a href="https://www.youtube.com/@mahinite"><img src="https://img.shields.io/badge/YOUTUBE-202B3C?style=for-the-badge&amp;logo=youtube&amp;logoColor=FBBF24" alt="YouTube"/></a>
-
-<br/><br/>
-
-*I don't need to know everything.*
-
-*I just want to stay curious enough to figure things out.*
-
-<br/>
-
-**Explore. Experiment. Build. Learn. Repeat.**
+<a href="https://mahinite.xyz/"><img src="https://img.shields.io/badge/VISIT_MAHINITE.XYZ-D94551?style=for-the-badge&amp;logo=cloudflarepages&amp;logoColor=F1F5F9" alt="Visit my portfolio"/></a>
+<a href="https://www.instagram.com/_.mahin.n_/"><img src="https://img.shields.io/badge/INSTAGRAM-202B3C?style=for-the-badge&amp;logo=instagram&amp;logoColor=F07880" alt="Instagram"/></a>
+<a href="https://www.youtube.com/@mahinite"><img src="https://img.shields.io/badge/YOUTUBE-202B3C?style=for-the-badge&amp;logo=youtube&amp;logoColor=D94551" alt="YouTube"/></a>
 
 <br/><br/>
 
-<a href="https://mahinite.pages.dev">
-  <img src="https://img.shields.io/badge/VISIT_MAHINITE.PAGES.DEV-D94551?style=for-the-badge&amp;logo=cloudflarepages&amp;logoColor=F1F5F9" alt="Visit my portfolio"/>
-</a>
-
-<br/><br/>
-
-<sub>PORTFOLIO COLOUR SYSTEM</sub>
-
+<sub>PORTFOLIO PALETTE</sub><br/>
 <img src="https://img.shields.io/badge/BASE-0B0F17?style=flat-square&amp;labelColor=0B0F17" alt="Base navy"/>
 <img src="https://img.shields.io/badge/SURFACE-111827?style=flat-square&amp;labelColor=111827" alt="Surface navy"/>
 <img src="https://img.shields.io/badge/TEXT-F1F5F9?style=flat-square&amp;labelColor=F1F5F9" alt="Text"/>
-<img src="https://img.shields.io/badge/MUTED-94A3B8?style=flat-square&amp;labelColor=94A3B8" alt="Muted slate"/>
+<img src="https://img.shields.io/badge/SLATE-94A3B8?style=flat-square&amp;labelColor=94A3B8" alt="Slate"/>
 <img src="https://img.shields.io/badge/ACCENT-D94551?style=flat-square&amp;labelColor=D94551" alt="Red accent"/>
-<img src="https://img.shields.io/badge/WARM-FBBF24?style=flat-square&amp;labelColor=FBBF24" alt="Warm gold"/>
-
-<br/>
-
-<sub>INSTRUMENT SERIF · PLUS JAKARTA SANS · JETBRAINS MONO</sub>
 
 <br/><br/>
 
-<a href="https://mahinite.pages.dev">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:D94551,55:0D131F,100:0B0F17&amp;height=120&amp;section=footer" alt=""/>
-</a>
+<sub>INSTRUMENT SERIF · PLUS JAKARTA SANS · JETBRAINS MONO</sub>
 
 </div>
