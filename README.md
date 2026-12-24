@@ -51,22 +51,22 @@ Explore my projects and story at **[mahinite.xyz ↗](https://mahinite.xyz/)**.
 
 <h3><a href="https://github.com/Mahinite/Shelf">Shelf ↗</a></h3>
 
-**A calmer place for study notes.**
+<strong>A calmer place for study notes.</strong>
 
 A Flutter study library for organizing and sharing PDFs through rooms, subjects, and chapters.
 
-`FLUTTER` · `DART` · `SUPABASE`
+<code>FLUTTER</code> · <code>DART</code> · <code>SUPABASE</code>
 
 </td>
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/farazkayan/SoundMesh">SoundMesh ↗</a></h3>
 
-**Multiple phones. One listening experience.**
+<strong>Multiple phones. One listening experience.</strong>
 
 A collaborative Android project exploring synchronized audio playback across nearby devices.
 
-`ANDROID` · `AUDIO` · `COLLABORATION`
+<code>ANDROID</code> · <code>AUDIO</code> · <code>COLLABORATION</code>
 
 </td>
 </tr>
@@ -75,22 +75,22 @@ A collaborative Android project exploring synchronized audio playback across nea
 
 <h3><a href="https://github.com/mahinite/tawt-legacy">TAWT Legacy ↗</a></h3>
 
-**Pick a task. Focus. Execute.**
+<strong>Pick a task. Focus. Execute.</strong>
 
 A lightweight, installable focus timer built around a task list and focused work sessions.
 
-`REACT` · `TYPESCRIPT` · `PWA`
+<code>REACT</code> · <code>TYPESCRIPT</code> · <code>PWA</code>
 
 </td>
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/mahinite/fikro-public">Fikro ↗</a></h3>
 
-**Capture ideas before they're lost.**
+<strong>Capture ideas before they're lost.</strong>
 
 A local-first workspace for collecting creative ideas, hooks, and references with a desktop app and Chrome companion.
 
-`PYTHON` · `PYSIDE6` · `CHROME EXTENSION`
+<code>PYTHON</code> · <code>PYSIDE6</code> · <code>CHROME EXTENSION</code>
 
 </td>
 </tr>
