@@ -182,15 +182,3 @@ I also enjoy visual design, motion, and video editing.
 
 <br/><br/>
 
-<sub>PORTFOLIO PALETTE</sub><br/>
-<img src="https://img.shields.io/badge/BASE-0B0F17?style=flat-square&amp;labelColor=0B0F17" alt="Base navy"/>
-<img src="https://img.shields.io/badge/SURFACE-111827?style=flat-square&amp;labelColor=111827" alt="Surface navy"/>
-<img src="https://img.shields.io/badge/TEXT-F1F5F9?style=flat-square&amp;labelColor=F1F5F9" alt="Text"/>
-<img src="https://img.shields.io/badge/SLATE-94A3B8?style=flat-square&amp;labelColor=94A3B8" alt="Slate"/>
-<img src="https://img.shields.io/badge/ACCENT-D94551?style=flat-square&amp;labelColor=D94551" alt="Red accent"/>
-
-<br/><br/>
-
-<sub>INSTRUMENT SERIF · PLUS JAKARTA SANS · JETBRAINS MONO</sub>
-
-</div>
